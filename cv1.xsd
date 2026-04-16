@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="cv1">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="nombre" type="xs:string"/>
+        <xs:element name="anyo-nacimiento" type="xs:string"/>
+        
+        <xs:element name="residencia">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="pais" type="xs:string"/>
+              <xs:element name="ciudad" type="xs:string"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="contacto">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="telefono" type="xs:string"/>
+              <xs:element name="email" type="xs:string"/>
+              <xs:element name="Linkedln" type="xs:anyURL" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Descripcion" type="xs:string"/>
+
+        <xs:element name="competencias">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="competencia" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="nombre" type="xs:string" use="required"/>
+                  <xs:attribute name="nivel" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="formacion" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="titulo" type="xs:string"  use="required"/>
+              <xs:element name="centro" type="xs:string"  use="required"/>
+              <xs:element name="anyo" type="xs:string" use="required" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="experiencia-profesional" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="puesto" type="xs:string"/>
+              <xs:element name="empresa" type="xs:string"/>
+              <xs:element name="inicio" type="xs:date"/>
+              <xs:element name="fin" type="xs:string"/> </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

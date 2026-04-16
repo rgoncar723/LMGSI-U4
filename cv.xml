@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding ="utf-8"?>
+<cv 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="cv1.xsd">
+    <nombre> </nombre>
+    <anyo-nacimiento> </anyo-nacimiento>
+    <residencia>
+        <pais> </pais>
+        <ciudad> </ciudad>
+    </residencia> 
+    <contacto>
+        <telefono> </telefono>
+        <email> </email>
+        <Linkedln> </Linkedln>
+    </contacto>
+    <Descripcion> </Descripcion>
+    <competencias>
+        <competencia nombre="" nivel=""/>
+    </competencias>
+    <formacion>
+        <titulo> </titulo>
+        <centro> </centro>
+        <anyo> </anyo>
+    </formacion>
+    <experiencia-profesional>
+        <puesto> </puesto>
+        <empresa> </empresa>
+        <inicio> </inicio>
+        <fin> </fin>
+    </experiencia-profesional>
+</cv>
