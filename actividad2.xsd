@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmls:xs="https://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="viajes_turisticos">
+    <xs:complexType>
+      <xs:sequence>
+	  
+        <xs:element name="viaje" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <xs:element name="clientes">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="cliente" minOccurs="1" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="nombre" type="xs:string"/>
+                          <xs:element name="apellidos" type="xs:string"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+            
+              <xs:element name="fecha_inicio" type="xs:date"/>
+              <xs:element name="fecha_fin" type="xs:date"/>
+
+              <xs:element name="origen" type="xs:string"/>
+
+              <xs:element name="posibles_destinos" maxOccurs="1">
+                <xs:complexType>
+                  <xs:sequence>
+				 
+                    <xs:element name="destino" minOccurs="1" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ciudad" type="xs:string"/>
+                          <xs:element name="hotel" type="xs:string"/>
+                          <xs:element name="noches" type="xs:integer"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="precio" type="xs:decimal"/>
+
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

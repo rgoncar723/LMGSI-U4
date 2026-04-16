@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viajes_turisticos
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="actividad2.xsd">
+    <viaje>
+        <clientes>
+            <cliente>
+                <nombre></nombre>
+                <apellidos></apellidos>
+            </cliente>
+            <cliente>
+                <nombre></nombre>
+                <apellidos></apellidos>
+            </cliente>
+        </clientes>
+        <fecha_inicio></fecha_inicio>
+        <fecha_fin></fecha_fin>
+        <origen></origen>
+        <posibles_destinos>
+            <destino>
+                <ciudad></ciudad>
+                <hotel></hotel>
+                <noches></noches>
+            </destino>
+            <destino>
+                <ciudad></ciudad>
+                <hotel></hotel>
+                <noches></noches>
+            </destino>
+            <destino>
+                <ciudad></ciudad>
+                <hotel></hotel>
+                <noches></noches>
+            </destino>
+        </posibles_destinos>
+        <precio></precio>
+    </viaje>
+</viajes_turisticos>
