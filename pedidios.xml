@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pedidos
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="pedidios.xsd">
+	<pedido id="">
+		<cliente>
+			<nombre></nombre>
+			<email></email>
+		</cliente>
+		<fecha></fecha>
+		<componentes>
+			<componente tipo="">
+				<nombre></nombre>
+				<marca></marca>
+				<precio></precio>
+				<cantidad></cantidad>
+			</componente>
+		</componentes>
+		<precio-total></precio-total>
+	</pedido>
+</pedidos>

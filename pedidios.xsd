@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="pedidos">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="pedido" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+       
+              <xs:element name="cliente">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="nombre" type="xs:string"/>
+                    <xs:element name="email" type="xs:string"/>
+                    <xs:element name="telefono" type="xs:string" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+            
+              <xs:choice>
+                <xs:sequence>
+                  <xs:element name="fecha" type="xs:date"/>
+                  <xs:element name="componentes">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="componente" minOccurs="0" maxOccurs="unbounded">
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element name="nombre" type="xs:string"/>
+                              <xs:element name="marca" type="xs:string"/>
+                              <xs:element name="precio" type="xs:decimal"/>
+                              <xs:element name="cantidad" type="xs:integer"/>
+                            </xs:sequence>
+                            <xs:attribute name="tipo" type="xs:string" use="required"/>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:sequence>
+
+                <xs:sequence>
+                  <xs:element name="componentes">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="componente" minOccurs="0" maxOccurs="unbounded">
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element name="nombre" type="xs:string"/>
+                              <xs:element name="marca" type="xs:string"/>
+                              <xs:element name="precio" type="xs:decimal"/>
+                              <xs:element name="cantidad" type="xs:integer"/>
+                            </xs:sequence>
+                            <xs:attribute name="tipo" type="xs:string" use="required"/>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="fecha" type="xs:date"/>
+                </xs:sequence>
+              </xs:choice>
+
+              <xs:element name="precio-total" type="xs:decimal"/>
+			 </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="optional"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
